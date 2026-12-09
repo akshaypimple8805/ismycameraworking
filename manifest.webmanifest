@@ -1,0 +1,17 @@
+{
+  "name": "IsMyCameraWorking | Free Webcam, Mic & Resolution Test",
+  "short_name": "CameraTest",
+  "description": "Free private browser webcam test, microphone waveform check, Zoom pre-call test, 720p/1080p/4K resolution prober, online camera mirror, and error troubleshooter.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#fcfcfd",
+  "theme_color": "#fcfcfd",
+  "icons": [
+    {
+      "src": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230f172a'/%3E%3Crect x='10' y='18' width='32' height='28' rx='6' fill='%23047857'/%3E%3Cpolygon points='44,25 56,19 56,45 44,39' fill='%231d4ed8'/%3E%3Ccircle cx='26' cy='32' r='7' fill='%23fcfcfd'/%3E%3Ccircle cx='26' cy='32' r='3.2' fill='%23047857'/%3E%3C/svg%3E",
+      "sizes": "64x64 192x192 512x512",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+# IsMyCameraWorking
+> Free 100% client-side browser webcam tester, microphone VU visualizer, Zoom/Meet pre-call framing check, active 480p/720p/1080p/4K resolution & FPS prober, mirror & PNG/WebM snapshot tool, and OS/app camera error troubleshooter.
+
+## Core Tools & Dedicated Split Pages
+- [Is My Camera Working? Home Diagnostics (72 Languages)](https://ismycameraworking.maharashtraboardsolutions.net/): Instant 1-click live webcam preview with real-time resolution, FPS, aspect ratio, brightness diagnostics, and automatic error fixes (NotAllowedError, NotFoundError, NotReadableError, black frames).
+- [Camera and Mic Test](https://ismycameraworking.maharashtraboardsolutions.net/camera-and-mic-test/): Unified dual-stream webcam and Web Audio microphone waveform test, 5-second voice playback loop, and speaker chime verification.
+- [Zoom Camera Test Online](https://ismycameraworking.maharashtraboardsolutions.net/zoom-camera-test/): Pre-call camera, framing grid, lighting check, mirror vs call-view simulator, and platform permission guides for Zoom, Google Meet, Microsoft Teams, and Discord without joining a meeting.
+- [Webcam Resolution & FPS Test](https://ismycameraworking.maharashtraboardsolutions.net/webcam-resolution-test/): Active getUserMedia constraint prober across 480p, 720p, 1080p, and 4K tiers with live FPS measurement and bitrate estimates.
+- [Webcam Mirror & Snapshot](https://ismycameraworking.maharashtraboardsolutions.net/webcam-mirror-and-snapshot/): Zero-lag browser mirror with horizontal/vertical flip, brightness and contrast sliders, PNG snapshot download, and WebM video clip recorder.
+- [Camera Not Working Fix](https://ismycameraworking.maharashtraboardsolutions.net/camera-not-working-fix/): Interactive troubleshooter for Windows 11, macOS, Chromebook, iPhone, and Android camera black screen, privacy locks, and competing app errors.
+- [All Camera Tools Hub](https://ismycameraworking.maharashtraboardsolutions.net/tools/): Directory of all interactive camera, microphone, resolution, and troubleshooting utilities.
+
+## Architecture & Policies
+- 100% client-side execution via HTML5, CSS3, Vanilla JavaScript, MediaDevices API, and Web Audio API.
+- Zero video or audio leaves the user's browser. Permission prompts trigger strictly on user click.
+- Contact & feedback: marathijosh143@gmail.com
+- Legal pages: /about/, /contact/, /privacy-policy/, /disclaimer/, /terms/
