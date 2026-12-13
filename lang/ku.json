@@ -72,5 +72,10 @@
   "btn_speaker": "Test Speaker Chime",
   "privacy_gate_msg": "Kêmê Navêkê bi rêvekirinê navêkê. Nav û sêlêkî navêkê nînin.",
   "privacy_sla": "100% veberî browser WebRTC & Web Audio pêşniyar: destûr tenê li ser klikê de hate dayîn, hergiz tomarkirin an barkirin nabe.",
-  "ad_reserve": "Slotê Sponsor / AdSense Ready (Jêrî Stêja Kamerayê, Bê Guhertina Layout)"
+  "ad_reserve": "Slotê Sponsor / AdSense Ready (Jêrî Stêja Kamerayê, Bê Guhertina Layout)",
+  "h3_mic_wave": "Nivîsarê Mikrofonê ya Jî û Testê Spîkara",
+  "h3_zoom_prep": "Dîtina Pêşkanîya Gotûbêja Rast û Kontrolê Framing",
+  "btn_zoom_call": "Pêşdîtina Dîtina Gotûbêjê (Bê Miror)",
+  "p_zoom_prep": "Framingê nivîsarê ya ser-sereyê bi gridê rule-of-thirds 16:9 bibinî, roshanîya garî ya frontê bibinî, û kamerayê û mikrofonê ya fa'îl bibinî ji ber ku Zoom, Google Meet, Microsoft Teams, ya Discord bibinî.",
+  "h3_res_matrix": "Matrikê Şopandina Sensora Fa'îl (480p ta 4K)"
 }

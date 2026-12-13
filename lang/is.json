@@ -72,5 +72,10 @@
   "btn_speaker": "Prófa hljóðútbúning",
   "privacy_gate_msg": "Smelltu á Vegna vísualínu til að sýna forritunarmynd. Engin mynd eða heilað er send út frá forritinu.",
   "privacy_sla": "100% persónuverulegna vísualínu WebRTC & Web Audio: leyfi er kveikt bara á smelltu, aldrei skráð eða send út.",
-  "ad_reserve": "Fjárhættan / AdSense Klárað Staðsetning (Undir Vísualínu, Engin Breyting Stjórnsýslu)"
+  "ad_reserve": "Fjárhættan / AdSense Klárað Staðsetning (Undir Vísualínu, Engin Breyting Stjórnsýslu)",
+  "h3_mic_wave": "Lífsandi hljóðmikils hreinslínja & hljóðþjónustaprófanir",
+  "h3_zoom_prep": "Fyrirfarskoðun fundar & rammiprófun",
+  "btn_zoom_call": "Fyrirfarskoðun fundar (óspeglað)",
+  "p_zoom_prep": "Athuga augalega rammi með 16:9 tredjuleiðarrett, staðfesti varman framliðsljós og staðfesti virka myndavélina og hljóðmikilina áður en þú byrjar á Zoom, Google Meet, Microsoft Teams eða Discord.",
+  "h3_res_matrix": "Virkt sensorhæfileikamat (480p til 4K)"
 }

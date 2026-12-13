@@ -72,5 +72,10 @@
   "btn_speaker": "Test Speaker Chime",
   "privacy_gate_msg": "Click Start Camera kutoa preview ya kawaida. Video au audio hazitokea kwa kimataifa.",
   "privacy_sla": "100% private browser WebRTC & Web Audio preview: hatua za haki zinaweza kuwepo tu kwa kufungua, hazitumwa au huwekafu.",
-  "ad_reserve": "Sofia la Kwenye Kwenye Mfuatilishi / AdSense (Kichwa cha Kwenye Mfuatilishi, Hasara ya Ubadilisho wa Kikomo)"
+  "ad_reserve": "Sofia la Kwenye Kwenye Mfuatilishi / AdSense (Kichwa cha Kwenye Mfuatilishi, Hasara ya Ubadilisho wa Kikomo)",
+  "h3_mic_wave": "Mpangilio wa Mikrofono wa Kawaida na Jaribio ya Kikwazo",
+  "h3_zoom_prep": "Angalia ya Mbele ya Mkutano na Angalia ya Kinyesi",
+  "btn_zoom_call": "Angalia Kinyesi ya Mkutano (Usio na Ukianguka)",
+  "p_zoom_prep": "Angalia kinyesi cha mstari wa kichwa kwa mfumo wa sehemu tatu wa 16:9, angalia mwanga mbele mweusi, na kuthibitisha kamera na mikrofono yako yenye uwezekano kabla ya kuanzisha Zoom, Google Meet, Microsoft Teams, au Discord.",
+  "h3_res_matrix": "Mfumo wa Uwezo wa Sensori ya Kawaida (480p hadi 4K)"
 }

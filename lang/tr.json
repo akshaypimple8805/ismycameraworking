@@ -72,5 +72,10 @@
   "btn_speaker": "Ses Uyarısı Test",
   "privacy_gate_msg": "Kamera Başlat'ı tıklayarak yerel önizleme yapın. Hiçbir video veya ses cihazınızdan dışarı çıkmaz.",
   "privacy_sla": "100% özel tarayıcı WebRTC & Web Audio önizlemesi: izin tetiklemeleri sadece tıklamada, asla kaydedilmez veya yüklenmez.",
-  "ad_reserve": "Sponsor / AdSense Hazır Alan (Kamera Etkisi Altı, Sıfır Layout Kayması)"
+  "ad_reserve": "Sponsor / AdSense Hazır Alan (Kamera Etkisi Altı, Sıfır Layout Kayması)",
+  "h3_mic_wave": "Canli Mikrofon Dalga Formu ve Hoparlor Testi",
+  "h3_zoom_prep": "Toplantu Oncesi Goruntu ve Kare Kontrolu",
+  "btn_zoom_call": "Onizleme Goruntusu (Ayna Degil)",
+  "p_zoom_prep": "16:9 kural-ucuncu grid ile goz seviyesinde karelemeyi kontrol edin, sicak on isigi dogrulayin ve Zoom, Google Meet, Microsoft Teams veya Discord baslatmadan once etkin kameranizi ve mikrofonunuzu onaylayin.",
+  "h3_res_matrix": "Etkin Sensor Yetenek Matrisi (480p den 4K a)"
 }

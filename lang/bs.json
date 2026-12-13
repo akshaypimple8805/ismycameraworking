@@ -72,5 +72,10 @@
   "btn_speaker": "Test glasnika",
   "privacy_gate_msg": "Klikni Start Kamera da biste videli lokalnu previews. Nema video ili audio koji izlazi iz vašeg uređaja.",
   "privacy_sla": "100% privatni preglednik WebRTC & Web Audio: dozvola aktivira se samo prilikom klikovanja, nikad nije snimljena ili poslata.",
-  "ad_reserve": "Sponzor / AdSense Spremljiva Slobodica (Ispod Kamera Scena, Nula Promena Pozicioniranja)"
+  "ad_reserve": "Sponzor / AdSense Spremljiva Slobodica (Ispod Kamera Scena, Nula Promena Pozicioniranja)",
+  "h3_mic_wave": "Živi val mikrofon & test zvučnika",
+  "h3_zoom_prep": "Pregled pre poziva & provjera okvira",
+  "btn_zoom_call": "Pregled pogleda poziva (bez ogledala)",
+  "p_zoom_prep": "Provjerite okvir na razini oka sa mrežom trećine 16:9, provjerite toplu prednju rasvjetu i potvrdite aktivnu kameru i mikrofon prije pokretanja Zoom, Google Meet, Microsoft Teams ili Discord.",
+  "h3_res_matrix": "Matrica aktivnih senzorskih mogućnosti (480p do 4K)"
 }

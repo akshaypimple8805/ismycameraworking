@@ -72,5 +72,10 @@
   "btn_speaker": "Kulakçılar üçün test uzu",
   "privacy_gate_msg": "Başlangıç Kamerasını Önizlemek İçin Başlat'a Basın. Cihazınızdan Hiçbir Video veya Ses Çıkmaz.",
   "privacy_sla": "100% Özel Tarayıcı WebRTC & Web Audio Önizlemesi: İzin Tetiklenmesi Sadece Tıklamada, Hiç Kayıt Altına Alınmaz veya Yüklenmez.",
-  "ad_reserve": "Reklam / AdSense Hazır Alanı (Kameranın Altı, Sıfır Düzen Kayması)"
+  "ad_reserve": "Reklam / AdSense Hazır Alanı (Kameranın Altı, Sıfır Düzen Kayması)",
+  "h3_mic_wave": "Canlı Mikrofon Dalga Forması və Dinamik Testi",
+  "h3_zoom_prep": "Toplantı Öncesi Görünüm və Çərçivə Yoxlaması",
+  "btn_zoom_call": "Çağırış Görünümünü Önizlə (Aynalanmamış)",
+  "p_zoom_prep": "16:9 üç hissə qaydası şəbəkəsi ilə göz səviyyəsində çərçivələməni yoxlayın, isti ön işığını yoxlayın və Zoom, Google Meet, Microsoft Teams və ya Discord-u başlatmadan əvvəl aktiv kameranızı və mikrofonunuzu təsdiqləyin.",
+  "h3_res_matrix": "Aktiv Sensor Qabiliyyət Matrisi (480p-dən 4K-a)"
 }

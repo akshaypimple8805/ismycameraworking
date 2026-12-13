@@ -72,5 +72,10 @@
   "btn_speaker": "Lautsprecher-Klingel testen",
   "privacy_gate_msg": "Auf Start Kamera klicken, um lokal eine Vorschau anzuzeigen. Es verlässt niemals Video oder Audio Ihr Gerät.",
   "privacy_sla": "100% private Browser-WeBRTC & Web Audio Vorschau: Berechtigungstrigger nur per Klick, nie aufgezeichnet oder hochgeladen.",
-  "ad_reserve": "Sponsor / AdSense Bereitstellungsplatz (Unter Kamerastage, null Layout-Verschiebung)"
+  "ad_reserve": "Sponsor / AdSense Bereitstellungsplatz (Unter Kamerastage, null Layout-Verschiebung)",
+  "h3_mic_wave": "Live-Mikrofon-Wellenform und Lautsprecher-Test",
+  "h3_zoom_prep": "Meeting-Voransicht und Bildausschnitt-Check",
+  "btn_zoom_call": "Anrufansicht vorab anzeigen (un gespiegelt)",
+  "p_zoom_prep": "Überprufen Sie die augenhohe Bildkomposition mit dem 16:9-Drittel-Raster, verifizieren Sie warme Frontbeleuchtung und bestatigen Sie Ihre aktive Kamera und Ihr Mikrofon, bevor Sie Zoom, Google Meet, Microsoft Teams oder Discord starten.",
+  "h3_res_matrix": "Aktive Sensor-Fahigkeitsmatrix (480p bis 4K)"
 }

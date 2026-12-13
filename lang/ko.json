@@ -72,5 +72,10 @@
   "btn_speaker": "스피커 테임 재생",
   "privacy_gate_msg": "카메라 시작을 클릭하여 로컬 미리보기. 영상이나 오디오가 기기에서 나가지 않습니다.",
   "privacy_sla": "100% 개인정보 보호 브라우저 WebRTC & Web Audio 미리보기: 클릭 시에만 권한 요청, 절대 녹화하거나 업로드하지 않음.",
-  "ad_reserve": "스폰서 / AdSense 준비 슬롯 (카메라 스테이지 아래, 레이아웃 이동 없음)"
+  "ad_reserve": "스폰서 / AdSense 준비 슬롯 (카메라 스테이지 아래, 레이아웃 이동 없음)",
+  "h3_mic_wave": "실시간 마이크 파형 및 스피커 테스트",
+  "h3_zoom_prep": "미팅 사전 통화 뷰 및 프레임 확인",
+  "btn_zoom_call": "통화 뷰 미리보기 (미러링 해제)",
+  "p_zoom_prep": "16:9 삼등분 그리드로 눈높이 프레임을 확인하고, 따뜻한 전면 조명을 검증하며, Zoom, Google Meet, Microsoft Teams 또는 Discord를 시작하기 전에 활성 카메라와 마이크를 확인하세요.",
+  "h3_res_matrix": "활성 센서 기능 매트릭스 (480p에서 4K까지)"
 }

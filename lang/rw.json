@@ -72,5 +72,10 @@
   "btn_speaker": "Kwishura imivoti y'ibikorwa",
   "privacy_gate_msg": "Kwiyumva kurya kuganira imyaka y'ubwiyunge, uragaze imyaka y'ubwiyunge. Nk'ubwiyunge nk'ubwiyunge.",
   "privacy_sla": "100% ubwiyunge WebRTC & Web Audio kurya kuganira imyaka y'ubwiyunge: ibyo zibiri zibonetse kuganira imyaka y'ubwiyunge, nta kuganira imyaka y'ubwiyunge nta kuganira imyaka y'ubwiyunge.",
-  "ad_reserve": "Ibihe by'ubwiyunge / AdSense (Ibihe by'ubwiyunge, Zero Layout Shift)"
+  "ad_reserve": "Ibihe by'ubwiyunge / AdSense (Ibihe by'ubwiyunge, Zero Layout Shift)",
+  "h3_mic_wave": "Inyenyeri yi microphone yiteyeje & Inyenyeri ya speaker",
+  "h3_zoom_prep": "Kwiga ku meeting & Kwinjira ku kwinjira",
+  "btn_zoom_call": "Reba Icyerekezo cy'Ikiganiro (Ntacyo Gukoresha)",
+  "p_zoom_prep": "Tekereza ubuhamya bwa meso nk'umutwe nk'umwanya wa 16:9 w'urwego rwa gatatu, emera umutekano mwo mu maso, kandi uemeze ko kamera na mikirofoni yawe irimo birimo neza imbere yo gutangira Zoom, Google Meet, Microsoft Teams, cyangwa Discord.",
+  "h3_res_matrix": "Ibipimo by'Ubuhanga bwa Sense (480p kugeza 4K)"
 }

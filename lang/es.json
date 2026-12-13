@@ -72,5 +72,10 @@
   "btn_speaker": "Probar Chime de Altavoces",
   "privacy_gate_msg": "Haga clic en Iniciar Cámara para previsualizar localmente. Ningún video ni audio sale de su dispositivo.",
   "privacy_sla": "100% navegador privado WebRTC & Web Audio vista previa: los permisos solo se activan al hacer clic, nunca grabados ni subidos.",
-  "ad_reserve": "Lote de patrocinio / AdSense listo (Debajo del escenario de cámara, sin desplazamiento de diseño)"
+  "ad_reserve": "Lote de patrocinio / AdSense listo (Debajo del escenario de cámara, sin desplazamiento de diseño)",
+  "h3_mic_wave": "Forma de onda del micrófono en vivo y prueba de altavoces",
+  "h3_zoom_prep": "Vista previa de la reunión y comprobación del encuadre",
+  "btn_zoom_call": "Vista previa de la llamada (sin espejo)",
+  "p_zoom_prep": "Compruebe el encuadre a nivel de los ojos con la cuadrícula de la regla de los tercios 16:9, verifique la iluminación frontal cálida y confirme su cámara y micrófono activos antes de iniciar Zoom, Google Meet, Microsoft Teams o Discord.",
+  "h3_res_matrix": "Matriz de capacidad del sensor activo (480p a 4K)"
 }

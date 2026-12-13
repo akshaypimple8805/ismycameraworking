@@ -72,5 +72,10 @@
   "btn_speaker": "Helimeeskirja testimine",
   "privacy_gate_msg": "Klõpsa Algus Kamera, et vaadata kohaliku. Videot või helta ei väljastu seadmest.",
   "privacy_sla": "100% privaatne brauser WebRTC & Web Audio enne luba klõpsu, mitte salvestatud ega üles laaditud.",
-  "ad_reserve": "Mainuse / AdSense Valmis Koha (Kamera Lava Alajärg, Nulli Laiuse Shift)"
+  "ad_reserve": "Mainuse / AdSense Valmis Koha (Kamera Lava Alajärg, Nulli Laiuse Shift)",
+  "h3_mic_wave": "Elav mikroofoni sisevõim ja kõlvatoo testimine",
+  "h3_zoom_prep": "Koolieelsed vaade ja raamistiku kontroll",
+  "btn_zoom_call": "Eelvaade kõnevaatest (peegeldamata)",
+  "p_zoom_prep": "Kontrolli silmatasemelist raamistiku 16:9 kolmandiku reegliga, verifitseerige sooja etutõust ja kinnitage aktiivne kaamera ja mikroofon enne Zoom, Google Meet, Microsoft Teams või Discord käivitamist.",
+  "h3_res_matrix": "Aktiivse sensorite oskuste maatriks (480p kuni 4K)"
 }

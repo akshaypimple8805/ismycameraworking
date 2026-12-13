@@ -72,5 +72,10 @@
   "btn_speaker": "Test Kasa da Kasa",
   "privacy_gate_msg": "Dauka Fita Kamera don kallo a wuri. Ba wani bidiyo ko sauti ba ya fita daga kayanka.",
   "privacy_sla": "100% tsirara shafin WebRTC & Web Audio kallo: izini kawai idan aka danna, ba a rubuta ko a load ba.",
-  "ad_reserve": "Mabudin Mai Tallafi / AdSense Daidai (Kasa Cikin Kamera, Ba Wani Canja Layout Ba)"
+  "ad_reserve": "Mabudin Mai Tallafi / AdSense Daidai (Kasa Cikin Kamera, Ba Wani Canja Layout Ba)",
+  "h3_mic_wave": "Tsarin Mai Tsanani na Mikrofoni & Gwaji na Spika",
+  "h3_zoom_prep": "Nuna Baya-bayan Taron & Duba Cikakken",
+  "btn_zoom_call": "Duba Nuna na Taron (Ba Wani Mai Kyauta Ba)",
+  "p_zoom_prep": "Duba cikakken da idanu da ƙa'idar 16:9 na guda uku, tabbatar da haske mai zafi daga gaban, kuma tabbatar da kamerar da ke aiki da mikrofoni kafin fara Zoom, Google Meet, Microsoft Teams, ko Discord.",
+  "h3_res_matrix": "Matris na Iyakar Sensor (480p zuwa 4K)"
 }

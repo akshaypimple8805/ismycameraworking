@@ -72,5 +72,10 @@
   "btn_speaker": "Test Speaker Chime",
   "privacy_gate_msg": "Kpọrọ ụlọ akpụkpọ akpụkpọ akpụkpọ, na ụlọ akpụkpọ akpụkpọ akpụkpọ. Nwere ụlọ akpụkpọ akpụkpọ akpụkpọ na ụlọ akpụkpọ akpụkpọ akpụkpọ.",
   "privacy_sla": "100% ụlọ akpụkpọ akpụkpọ akpụkpọ WebRTC & Web Audio akpụkpọ akpụkpọ akpụkpọ: ụlọ akpụkpọ akpụkpọ akpụkpọ akpụkpọ n'imepụta, akpụkpọ akpụkpọ akpụkpọ akpụkpọ.",
-  "ad_reserve": "Ihe n'imepụta / AdSense Ready Slot (N'imepụta akpụkpọ akpụkpọ akpụkpọ, Zero Layout Shift)"
+  "ad_reserve": "Ihe n'imepụta / AdSense Ready Slot (N'imepụta akpụkpọ akpụkpọ akpụkpọ, Zero Layout Shift)",
+  "h3_mic_wave": "Akaụzọ Ntụtụ Màikrọfọn & Nweta Ọnụnkwụ",
+  "h3_zoom_prep": "Ncheta Mba Ụka & Ncheta Framing",
+  "btn_zoom_call": "Ncheta Mba Ụka (Echighi Mirror)",
+  "p_zoom_prep": "Ncheta framing nke anya nke 16:9 nke nchikọta nke atọ, ncheta ọkụ ọcha nke nwere ike, ma kwuo ncheta ka kamera na maikrọfọn gị na-aga n'ihu n'ihu malite Zoom, Google Meet, Microsoft Teams, ma ọ bụ Discord.",
+  "h3_res_matrix": "Matrịks Ịchọta Sensor Na-aga n'ihu (480p nke 4K)"
 }

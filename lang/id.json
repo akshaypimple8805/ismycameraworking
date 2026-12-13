@@ -72,5 +72,10 @@
   "btn_speaker": "Uji Suara Speaker",
   "privacy_gate_msg": "Klik Mulai Kamera untuk pratinjau lokal. Nol video atau audio keluar dari perangkat Anda.",
   "privacy_sla": "Pratinjau browser WebRTC & Web Audio yang 100% privat: izin hanya dipicu pada klik, tidak pernah dicatat atau diunggah.",
-  "ad_reserve": "Slot Sponsor / AdSense Siap (Di Bawah Stage Kamera, Nol Geser Layout)"
+  "ad_reserve": "Slot Sponsor / AdSense Siap (Di Bawah Stage Kamera, Nol Geser Layout)",
+  "h3_mic_wave": "Gelombang Mikrofon Langsung & Pengujian Pemutar",
+  "h3_zoom_prep": "Tampilan Panggilan Sebelum Rapat & Pemeriksaan Bingkai",
+  "btn_zoom_call": "Pratinjau Tampilan Panggilan (Tidak Dikecermankan)",
+  "p_zoom_prep": "Periksa bingkai tingkat mata dengan grid aturan pertiga 16:9, verifikasi pencahayaan depan hangat, dan konfirmasi kamera serta mikrofon aktif sebelum meluncurkan Zoom, Google Meet, Microsoft Teams, atau Discord.",
+  "h3_res_matrix": "Matriks Kemampuan Sensor Aktif (480p hingga 4K)"
 }

@@ -72,5 +72,10 @@
   "btn_speaker": "Hangkimeneti hangjel tesztelése",
   "privacy_gate_msg": "Kattintson a Kamera indítására a helyi előnézethez. Nincs videó vagy hang, amely elhagyja a eszközt.",
   "privacy_sla": "100% privát böngésző WebRTC & Web Audio előnézése: engedélycsak klikkra aktiválódik, sosem rögzített vagy feltöltött.",
-  "ad_reserve": "Sponszor / AdSense kész sáv (Alul a kamera pálya, nulla elmozdulás)"
+  "ad_reserve": "Sponszor / AdSense kész sáv (Alul a kamera pálya, nulla elmozdulás)",
+  "h3_mic_wave": "Élő mikrofon hullámforma és hangszóró teszt",
+  "h3_zoom_prep": "Előhívás nézet és vágás ellenőrzés",
+  "btn_zoom_call": "Előnézet hívás nézet (nem tükrözött)",
+  "p_zoom_prep": "Ellenőrizze a szemmagasságú vágást a 16:9 harmadrészt rácsával, erősítse meg a meleg előlámpást, és erősítse meg az aktív kamerát és mikrofont a Zoom, Google Meet, Microsoft Teams vagy Discord elindítása előtt.",
+  "h3_res_matrix": "Aktív szenzor képesség mátrix (480p-től 4K-ig)"
 }

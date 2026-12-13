@@ -72,5 +72,10 @@
   "btn_speaker": "Test Głośnika Sygnałowy",
   "privacy_gate_msg": "Kliknij Start Kamera, aby podgląd lokalnie. Zero wideo lub audio opuszcza Twoje urządzenie.",
   "privacy_sla": "100% prywatny przeglądarka WebRTC & Web Audio podgląd: zgody aktywowane tylko po kliknięciu, nigdy nie nagrywane ani przesyłane.",
-  "ad_reserve": "Gotowiec sponsorskich / AdSense (Poniżej Etapu Kamerą, Zero Przesunięcie Układu)"
+  "ad_reserve": "Gotowiec sponsorskich / AdSense (Poniżej Etapu Kamerą, Zero Przesunięcie Układu)",
+  "h3_mic_wave": "Żywa forma fali mikrofonu i test głośnika",
+  "h3_zoom_prep": "Widok przed spotkaniem i sprawdzenie kadrowania",
+  "btn_zoom_call": "Podgląd widoku połączenia (bez lustrzanego odbicia)",
+  "p_zoom_prep": "Sprawdź kadrowanie na poziomie oczu z siatką reguły trzecich 16:9, zweryfikuj ciepłe oświetlenie od przodu i potwierdź aktywną kamerę oraz mikrofon przed uruchomieniem Zooma, Google Meet, Microsoft Teams lub Discorda.",
+  "h3_res_matrix": "Aktywna macierz możliwości czujnika (od 480p do 4K)"
 }

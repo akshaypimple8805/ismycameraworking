@@ -72,5 +72,10 @@
   "btn_speaker": "Toets Spreekkanaal",
   "privacy_gate_msg": "Klik op Start Kamera om lokaal te prewiewe. Niks video of audio verlaat jou apparaat.",
   "privacy_sla": "100% privaat browser WebRTC & Web Audio voorbeeld: toestemmingsaaktivering slegs klik, nooit opgeneem of geüpload nie.",
-  "ad_reserve": "Sponsor / AdSense gereed slot (onder kamera-stadium, nul lay-out verskuiving)"
+  "ad_reserve": "Sponsor / AdSense gereed slot (onder kamera-stadium, nul lay-out verskuiving)",
+  "h3_mic_wave": "Live mikrofoongolfvorm & luidsprekertoets",
+  "h3_zoom_prep": "Vergadering vooraf-aansig & raamwerkkontrole",
+  "btn_zoom_call": "Vooraf-aansig (ongespieëld)",
+  "p_zoom_prep": "Controleer oogvlak-raamwerk met die 16:9 reël-der-derdes roet, verifieer warm voorligting, en bevestig jou aktiewe kamera en mikrofoon voor jy Zoom, Google Meet, Microsoft Teams, of Discord lanceer.",
+  "h3_res_matrix": "Aktiewe sensor-kapasiteitsmatriks (480p tot 4K)"
 }

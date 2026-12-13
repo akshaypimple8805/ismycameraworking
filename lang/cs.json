@@ -72,5 +72,10 @@
   "btn_speaker": "Test reproduktorového signálu",
   "privacy_gate_msg": "Klikněte na Start kamery pro místní náhled. Žádné video ani audio neopouští vaše zařízení.",
   "privacy_sla": "100% soukromý prohlížeč WebRTC & Web Audio náhled: oprávnění se aktivují pouze po kliknutí, nikdy nejsou nahrána nebo odeslána.",
-  "ad_reserve": "Sponzor / AdSense připravená pozice (Pod kamerou, nulový posun layoutu)"
+  "ad_reserve": "Sponzor / AdSense připravená pozice (Pod kamerou, nulový posun layoutu)",
+  "h3_mic_wave": "Živá vlna mikrofonu a test reproduktoru",
+  "h3_zoom_prep": "Předvolání schůzky a kontrola snímání",
+  "btn_zoom_call": "Náhled pohledu volání (nezrcadlené)",
+  "p_zoom_prep": "Zkontrolujte snímání na úrovni očí pomocí mřížky pravidla třetin 16:9, ověřte teplé osvětlení zepředu a potvrďte aktivní kameru a mikrofon před spuštěním Zoom, Google Meet, Microsoft Teams nebo Discord.",
+  "h3_res_matrix": "Aktivní matici schopností senzoru (480p až 4K)"
 }

@@ -72,5 +72,10 @@
   "btn_speaker": "Provar campana d'altaveus",
   "privacy_gate_msg": "Clicca Iniciar càmera per a veure la previsualització local. Cap vídeo o àudio surt del teu dispositiu.",
   "privacy_sla": "Previsualització WebRTC i Web Audio 100% privada: només es demana permís al clic, mai s'atura ni s'upload.",
-  "ad_reserve": "Espai reservat a patrocinador / AdSense (Abajo de l'etapa de càmera, desplaçament zero de disposició)"
+  "ad_reserve": "Espai reservat a patrocinador / AdSense (Abajo de l'etapa de càmera, desplaçament zero de disposició)",
+  "h3_mic_wave": "Ondes del micròfon en directe i prova d'altaveu",
+  "h3_zoom_prep": "Vista prèvia de la reunió i comprovació de l'encadrament",
+  "btn_zoom_call": "Vista prèvia de la trucada (no reflectida)",
+  "p_zoom_prep": "Comproveu l'encadrament a la altura dels ulls amb la quadrícula de la regla dels terços 16:9, verifiqueu l'il·luminació frontal càlida i confirmeu la càmera i el micròfon actius abans d'iniciar Zoom, Google Meet, Microsoft Teams o Discord.",
+  "h3_res_matrix": "Matriu de capacitats del sensor actiu (de 480p a 4K)"
 }

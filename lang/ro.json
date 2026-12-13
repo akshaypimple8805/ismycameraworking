@@ -72,5 +72,10 @@
   "btn_speaker": "Test sunet",
   "privacy_gate_msg": "Apasă Start Camera pentru a vedea previsualizarea locală. Nicio video sau audio nu iese din dispozitiv.",
   "privacy_sla": "100% browser private WebRTC & Web Audio preview: permisiunea se declanșează doar pe click, nu este înregistrată sau încărcată.",
-  "ad_reserve": "Slot de sponsor / AdSense Gata (Sub Scenul Camerei, Shift Zero de Layout)"
+  "ad_reserve": "Slot de sponsor / AdSense Gata (Sub Scenul Camerei, Shift Zero de Layout)",
+  "h3_mic_wave": "Forma de undă microfon live și test difuzor",
+  "h3_zoom_prep": "Vizualizare prealabilă întâlnire și verificare cadrare",
+  "btn_zoom_call": "Previzualizare vizualizare apel (fără oglindire)",
+  "p_zoom_prep": "Verificați cadrarea la nivelul ochilor cu rețeaua de treimi 16:9, verificați iluminarea caldă din fața și confirmați camera și microfonul activi înainte de a lansa Zoom, Google Meet, Microsoft Teams sau Discord.",
+  "h3_res_matrix": "Matrice de capacitate a senzorului activ (480p până la 4K)"
 }

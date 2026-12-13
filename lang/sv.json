@@ -72,5 +72,10 @@
   "btn_speaker": "Testa högtalare",
   "privacy_gate_msg": "Klicka på Start Kamera för att visa lokalt. Inget video eller ljud lämnar din enhet.",
   "privacy_sla": "100% privat webbläsare WebRTC & Web Audio-förhandsgranskning: tillstånd utlöses endast vid klick, aldrig inspelat eller uppladdat.",
-  "ad_reserve": "Sponsor / AdSense-reklamplats (Under kamerascenen, noll layout-förskjutning)"
+  "ad_reserve": "Sponsor / AdSense-reklamplats (Under kamerascenen, noll layout-förskjutning)",
+  "h3_mic_wave": "Live mikrofonvågform och högtalartest",
+  "h3_zoom_prep": "Mötesförhandsvisning och bildramskontroll",
+  "btn_zoom_call": "Förhandsgranska samtalsvy (ospeglad)",
+  "p_zoom_prep": "Kontrollera ögonhöjdsinramning med rutnätet för 16:9-regeln om tredjedelar, verifiera varm belysning framifrån och bekräfta din aktiva kamera och mikrofon innan du startar Zoom, Google Meet, Microsoft Teams eller Discord.",
+  "h3_res_matrix": "Aktiv sensorkapacitetsmatris (480p till 4K)"
 }

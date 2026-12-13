@@ -72,5 +72,10 @@
   "btn_speaker": "测试扬声器铃声",
   "privacy_gate_msg": "点击启动摄像头进行本地预览。零视频或音频会离开您的设备。",
   "privacy_sla": "100% 私密浏览 WebRTC & Web Audio 预览：点击时才触发权限，永不录制或上传。",
-  "ad_reserve": "赞助商 / AdSense 就绪插槽（相机舞台下方，零布局位移）"
+  "ad_reserve": "赞助商 / AdSense 就绪插槽（相机舞台下方，零布局位移）",
+  "h3_mic_wave": "实时麦克风波形与扬声器测试",
+  "h3_zoom_prep": "会议预览视图与构图检查",
+  "btn_zoom_call": "预览通话视图（非镜像）",
+  "p_zoom_prep": "使用 16:9 三分法网格检查平视构图，确认暖色正面光照，并在启动 Zoom、Google Meet、Microsoft Teams 或 Discord 前确认当前使用的摄像头和麦克风。",
+  "h3_res_matrix": "活动传感器能力矩阵（480p 至 4K）"
 }

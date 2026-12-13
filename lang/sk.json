@@ -72,5 +72,10 @@
   "btn_speaker": "Preizkušaj glasovnik",
   "privacy_gate_msg": "Klikni Zaženi kamero za lokalno preizkušanje. Nič video ali audio ni vašo napravo.",
   "privacy_sla": "100% soukromý prehliadač WebRTC & Web Audio náhľad: oprávnenie sa aktivuje iba pri kliknutí, nikdy nebolo nahraté alebo odoslané.",
-  "ad_reserve": "Sponzor / AdSense Ready Slot (Pod kamerovým štádom, nula posuvu layoutu)"
+  "ad_reserve": "Sponzor / AdSense Ready Slot (Pod kamerovým štádom, nula posuvu layoutu)",
+  "h3_mic_wave": "Živá vlnová forma mikrofonu a test reproduktorov",
+  "h3_zoom_prep": "Predvolanie schôzky a kontrola rámca",
+  "btn_zoom_call": "Náhľad pohľadu na hovor (nezrkadlený)",
+  "p_zoom_prep": "Skontrolujte rámovanie v úrovni očí pomocou mriežky 16:9 podľa pravidla tretín, overte teplé predné osvetlenie a potvrďte aktívnu kameru a mikrofon pred spustením Zoom, Google Meet, Microsoft Teams alebo Discord.",
+  "h3_res_matrix": "Matica aktívnych možností senzora (480p až 4K)"
 }

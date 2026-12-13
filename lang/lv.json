@@ -72,5 +72,10 @@
   "btn_speaker": "Izpētīt Spēku Zvuku",
   "privacy_gate_msg": "Sākiet kameras izskatu lokāli. Video vai audios neiziet no jūsu ierīces.",
   "privacy_sla": "100% privāta brauzerā WebRTC & Web Audio izskats: izkārtojums tikai uz klikšķi, nevai norakstīts vai neuzkāpi.",
-  "ad_reserve": "Sponsors / AdSense Gatavošs slogs (Lejupielādējamais kameras stadions, nulle layout izmaiņas)"
+  "ad_reserve": "Sponsors / AdSense Gatavošs slogs (Lejupielādējamais kameras stadions, nulle layout izmaiņas)",
+  "h3_mic_wave": "Izvadā esošā mikrofonu forma un kolonu tests",
+  "h3_zoom_prep": "Pirms sapulces skatījums un kadru pārbaude",
+  "btn_zoom_call": "Pirms sapulces skatījums (nespoguļots)",
+  "p_zoom_prep": "Pārbaudiet augšlīmeņa kadru ar 16:9 trešdaļas gridi, pārbaudiet siltu priekšgaismu un apstipriniet aktivās kameras un mikrofonu pirms Zoom, Google Meet, Microsoft Teams vai Discord palaišanas.",
+  "h3_res_matrix": "Aktīvā sensoru iespēju matrica (480p līdz 4K)"
 }

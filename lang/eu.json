@@ -72,5 +72,10 @@
   "btn_speaker": "Testea Zatikia",
   "privacy_gate_msg": "Klikatu Kamera-startra previsualizatzeko. Zerik ez aukeratu edo bidalitu kamera edo mikrofono.",
   "privacy_sla": "Previsualizazioa 100% pribatua WebRTC eta Web Audio-barra: izena bakarrik klikatutakoean eginda, ez baitan bidalita edo itxaron.",
-  "ad_reserve": "Sponsor / AdSense Sarea (Kamera Etxean Bukaera, Layout-aren Aldaketa Ez)"
+  "ad_reserve": "Sponsor / AdSense Sarea (Kamera Etxean Bukaera, Layout-aren Aldaketa Ez)",
+  "h3_mic_wave": "Mikrofonoa bizikoak eta altxerrako probak",
+  "h3_zoom_prep": "Topaketa lehenetsia eta marratze egokitzea",
+  "btn_zoom_call": "Aurrebista ikusi (ez espezulita)",
+  "p_zoom_prep": "Egileko marratzea egiaztatu 16:9 tuerto-tertzako xakekin, argi berria aurkitzen duzula egiaztatu eta Zoom, Google Meet, Microsoft Teams edo Discord hasteko kamera eta mikrofonoa aktiboak dirudi egiaztatu.",
+  "h3_res_matrix": "Sensore aktiboen eskaintza matrizea (480petik 4Kera)"
 }

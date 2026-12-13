@@ -72,5 +72,10 @@
   "btn_speaker": "Test Speaker Chime",
   "privacy_gate_msg": "Clice Starth Camera chun tighde a chur le comhairleach. Níl leagan idirnaid nó leagan idirnaid idir le himeacht as do dhuine.",
   "privacy_sla": "100% pribhriosta WebRTC & Web Audio tighde: comhairleacht a chur le comhairleach i ndiaidh, ní thosaítear nó n-imrítear amach.",
-  "ad_reserve": "Sleán Urraithe / AdSense Ullamh (Faoin Stáitse Camera, Neamhathrú Layout)"
+  "ad_reserve": "Sleán Urraithe / AdSense Ullamh (Faoin Stáitse Camera, Neamhathrú Layout)",
+  "h3_mic_wave": "Foirmeach Faoi Láthre Micreafóin & Tástáil Ghluaiseachta",
+  "h3_zoom_prep": "Amharc Réamhchruinneas Cruinneas & Fréamh",
+  "btn_zoom_call": "Réamhamharc Cruinneas (Neamh-athshreabhdaithe)",
+  "p_zoom_prep": "Bain triail as fréamh súile le grid treoir-tríúchán 16:9, measaigh solas réamhfhoirmiú te, agus firigh do chamara agus do mhicreafóin gníomhach roimh thosú ar Zoom, Google Meet, Microsoft Teams, nó Discord.",
+  "h3_res_matrix": "Matraisc Cumhachta Sensóra Gníomhach (480p go 4K)"
 }

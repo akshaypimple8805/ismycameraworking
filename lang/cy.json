@@ -72,5 +72,10 @@
   "btn_speaker": "Tystiolaeth Chwarel yr Eiriau",
   "privacy_gate_msg": "Clicwch Start Camera i gweld leol. Nid oes rhieni neu audio ar y device.",
   "privacy_sla": "100% private browser WebRTC & Web Audio preview: teithio cyflym yn unig ar y clic, nid yw'n cael ei rannu neu ei leihau.",
-  "ad_reserve": "Sponsor / AdSense Ready Slot (Isod o Stage Cam, Zero Layout Shift)"
+  "ad_reserve": "Sponsor / AdSense Ready Slot (Isod o Stage Cam, Zero Layout Shift)",
+  "h3_mic_wave": "Tafolen Microffon Byw a Chrawd Siaradydd",
+  "h3_zoom_prep": "Gweld Cyn Cyfarfod a Gwiriad Fframio",
+  "btn_zoom_call": "Rhagolwg Gweld Galwad (Heb ei Ymlyniad)",
+  "p_zoom_prep": "Gwiriwch fframio lefel llygad â'r grid tair-rhan 16:9, gwiriwch golgloi fron perthnasol, a chadarnhwch eich camera a microffon yn weithredol cyn lansio Zoom, Google Meet, Microsoft Teams, neu Discord.",
+  "h3_res_matrix": "Matrix Gallu SENSOR Weithredol (480p i 4K)"
 }

@@ -72,5 +72,10 @@
   "btn_speaker": "Test Speaker Chime",
   "privacy_gate_msg": "I-click ang Start Camera para mag-preview locally. Walang video o audio na lumalabas sa iyong device.",
   "privacy_sla": "100% pribadong browser WebRTC at Web Audio preview: pumapailang lang ng permitong may click, hindi kinukuha at hindi in-upload.",
-  "ad_reserve": "Ready Slot ng Sponsor / AdSense (Sa Ilalim ng Stage ng Kamera, Walang Layout Shift)"
+  "ad_reserve": "Ready Slot ng Sponsor / AdSense (Sa Ilalim ng Stage ng Kamera, Walang Layout Shift)",
+  "h3_mic_wave": "Live na Waveform ng Mikropono at Pagsusubaybay sa Speaker",
+  "h3_zoom_prep": "Pagbubuo bago ang Pulong at Pagsusuri sa Framing",
+  "btn_zoom_call": "Pagmasid sa Pananaw ng Pulong (Hindi Mirrored)",
+  "p_zoom_prep": "Suriin ang antas ng mata sa framing gamit ang grid ng 16:9 rule-of-thirds, pagsuriin ang mainit na liwanag sa harapan, at pahatid ang aktibong kamera at mikropono bago magsimula sa Zoom, Google Meet, Microsoft Teams, o Discord.",
+  "h3_res_matrix": "Matriks ng Aktibong Kakayahan ng Sensor (480p hanggang 4K)"
 }

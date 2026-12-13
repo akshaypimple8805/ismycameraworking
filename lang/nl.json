@@ -72,5 +72,10 @@
   "btn_speaker": "Test Speaker Chime",
   "privacy_gate_msg": "Klik op Start Camera om lokaal een voorbeeld te bekijken. Geen video of audio verlaat uw apparaat.",
   "privacy_sla": "100% private browser WebRTC & Web Audio preview: toestemmingsvraag alleen bij klik, nooit opgenomen of geüpload.",
-  "ad_reserve": "Sponsor / AdSense gereed slot (onder camera-onderdeel, nul lay-outverschuiving)"
+  "ad_reserve": "Sponsor / AdSense gereed slot (onder camera-onderdeel, nul lay-outverschuiving)",
+  "h3_mic_wave": "Live microfoongolfvorm en luidsprekertest",
+  "h3_zoom_prep": "Voorafgaande vergaderweergave en kadercontrole",
+  "btn_zoom_call": "Voorbeeld weergave (niet gespiegeld)",
+  "p_zoom_prep": "Controleer de ooghoogte-kadering met het 16:9 regel-der-derden raster, verifieer warme voorverlichting en bevestig uw actieve camera en microfoon voordat u Zoom, Google Meet, Microsoft Teams of Discord start.",
+  "h3_res_matrix": "Actieve sensorcapaciteitsmatrix (480p tot 4K)"
 }

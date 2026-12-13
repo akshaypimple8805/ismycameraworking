@@ -72,5 +72,10 @@
   "btn_speaker": "Test Casse Audio",
   "privacy_gate_msg": "Clicca Avvia Telecamera per la visualizzazione locale. Nessun video o audio esce dal dispositivo.",
   "privacy_sla": "anteprima browser WebRTC & Web Audio al 100% privata: i permessi si attivano solo al click, mai registrati o caricati.",
-  "ad_reserve": "Spazio pronto per Sponsor / AdSense (Sotto lo Stage della Fotocamera, Zero Spostamento Layout)"
+  "ad_reserve": "Spazio pronto per Sponsor / AdSense (Sotto lo Stage della Fotocamera, Zero Spostamento Layout)",
+  "h3_mic_wave": "Forma d'onda microfono dal vivo e test altoparlante",
+  "h3_zoom_prep": "Visualizzazione pre-riunione e controllo inquadratura",
+  "btn_zoom_call": "Anteprima visualizzazione chiamata (non specchiata)",
+  "p_zoom_prep": "Verifica l'inquadratura all'altezza degli occhi con la griglia della regola dei terzi 16:9, controlla l'illuminazione frontale calda e conferma la telecamera e il microfono attivi prima di avviare Zoom, Google Meet, Microsoft Teams o Discord.",
+  "h3_res_matrix": "Matrice capacità sensore attivo (da 480p a 4K)"
 }

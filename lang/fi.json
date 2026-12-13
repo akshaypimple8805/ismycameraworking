@@ -72,5 +72,10 @@
   "btn_speaker": "Testaa kaiutinmerkki",
   "privacy_gate_msg": "Napsauta Käynnistä kamera paikallista esikatselua varten. Ei yhtään videota tai ääntä lähtee laitteestasi.",
   "privacy_sla": "100% yksityisyyden selaimen WebRTC & Web Audio -ennakointi: lupa aktivoituu vain klikkauksella, ei tallenneta eikä lähetetä.",
-  "ad_reserve": "Sponsori / AdSense -valmiit mainospaikat (Alhaalla kameranäyttämöllä, nollan layout-shifttauksen)"
+  "ad_reserve": "Sponsori / AdSense -valmiit mainospaikat (Alhaalla kameranäyttämöllä, nollan layout-shifttauksen)",
+  "h3_mic_wave": "Live Mikrofonin Aaltomuoto ja Kaiutin Testi",
+  "h3_zoom_prep": "Kokouksen Ennakkonäkymä ja Kehystys Tarkistus",
+  "btn_zoom_call": "Esikatsele Puhelun Näkymää (Peilaamaton)",
+  "p_zoom_prep": "Tarkista silmätasolla oleva kehystys 16:9 kolmannossääntöruudulla, varmista lämmin etuvalaistus ja vahvista aktiivinen kamera ja mikrofonisi ennen Zoomin, Google Meetin, Microsoft Teamsin tai Discordin käynnistämistä.",
+  "h3_res_matrix": "Aktiivisen Anturin Kyky Matriisi (480p:stä 4K:aan)"
 }

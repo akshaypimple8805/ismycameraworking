@@ -72,5 +72,10 @@
   "btn_speaker": "Garsų įrenginio testavimas",
   "privacy_gate_msg": "Spustelėkite Start Camera, kad pamatytumėte lokalų vaizdą. Jokių vaizdo įrašų arba sesijų neturi išsijusti iš jūsų įrenginio.",
   "privacy_sla": "100% privatai naršyklės WebRTC & Web Audio pamatymas: leidimas įjungiamas tik antraškai, nerekordejamas ir nepradėjamas.",
-  "ad_reserve": "Sponsor / AdSense Gaminamoje vietoje (Po kamero scenos, nuliestus layout shift)"
+  "ad_reserve": "Sponsor / AdSense Gaminamoje vietoje (Po kamero scenos, nuliestus layout shift)",
+  "h3_mic_wave": "Gyvas mikrofonos bangos vaizdas ir garsiakalbio testas",
+  "h3_zoom_prep": "Susitikimo priešpagalvė ir kadro tikrinimas",
+  "btn_zoom_call": "Peržiūrėti susitikimo vaizdą (nespiegelintas)",
+  "p_zoom_prep": "Patikrinkite akų lygio kadrą naudodami 16:9 trečdalio tinklelį, įsitikinkite, kad šviesa yra šilta iš priekyje, ir patvirtinkite aktyvų kamerą ir mikrofoną prieš paleidžiant Zoom, Google Meet, Microsoft Teams arba Discord.",
+  "h3_res_matrix": "Aktyviosios sensorijos galimybės matrica (480p iki 4K)"
 }

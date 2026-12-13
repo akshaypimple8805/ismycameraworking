@@ -72,5 +72,10 @@
   "btn_speaker": "Testi i Zyrtareve",
   "privacy_gate_msg": "Klikni Start Kamera për të parë lokal. Video ose audio jo po kthehen nga dispozitiv.",
   "privacy_sla": "Browser WebRTC & Web Audio privat 100%: aktivimi i izinve vetëm në klik, nuk regjistruhet ose shpërndahet.",
-  "ad_reserve": "Slot Reklamor / AdSense Gati (Ndër Stage e Kamerës, Nulli Shift i Letrare)"
+  "ad_reserve": "Slot Reklamor / AdSense Gati (Ndër Stage e Kamerës, Nulli Shift i Letrare)",
+  "h3_mic_wave": "Forma e Valëve të Mikrofonit në Kohë-real & Test i Zvogëlit",
+  "h3_zoom_prep": "Paraprakje e Takimit & Kontroll i Framës",
+  "btn_zoom_call": "Paraprakje e Pamjes së Takimit (I Panjohur)",
+  "p_zoom_prep": "Kontrolloni framën në nivel sytë me rrjetin e tregut të tre-tretës 16:9, verifikoni dritën e ngrohtë para-prapë, dhe konfirmoni kamerën dhe mikrofonin e aktiv para se të nisni Zoom, Google Meet, Microsoft Teams, ose Discord.",
+  "h3_res_matrix": "Matrica e Kapaciteteve të Sensorit Aktiv (480p deri në 4K)"
 }

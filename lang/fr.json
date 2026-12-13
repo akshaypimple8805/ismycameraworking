@@ -72,5 +72,10 @@
   "btn_speaker": "Tester le son des haut-parleurs",
   "privacy_gate_msg": "Cliquez sur Démarrer la caméra pour prévisualiser localement. Aucune vidéo ni aucun audio ne quitte votre appareil.",
   "privacy_sla": "100% privé navigateur WebRTC & Web Audio aperçu : permission triggers only on click, never recorded or uploaded.",
-  "ad_reserve": "Emplacement de parrainage / AdSense Ready (Sous scène caméra, zéro décalage de layout)"
+  "ad_reserve": "Emplacement de parrainage / AdSense Ready (Sous scène caméra, zéro décalage de layout)",
+  "h3_mic_wave": "Forme d'onde du microphone en direct et test de haut-parleur",
+  "h3_zoom_prep": "Vue pre-appel et verification du cadrage",
+  "btn_zoom_call": "Apercu de la vue d'appel (non miroitee)",
+  "p_zoom_prep": "Verifiez le cadrage au niveau des yeux avec la grille de la regle des tiers en 16:9, verifiez l'eclairage chaud frontal et confirmez votre camera et votre microphone actives avant de lancer Zoom, Google Meet, Microsoft Teams ou Discord.",
+  "h3_res_matrix": "Matrice de capacite du capteur active (480p a 4K)"
 }

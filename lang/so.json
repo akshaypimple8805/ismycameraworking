@@ -72,5 +72,10 @@
   "btn_speaker": "Fadlan Tiri Qaraaxo Qoraal",
   "privacy_gate_msg": "Kusheynaa Kamera Keliya, kala duwan. Video iyo audio la'aan uu soo daawo ama uu qaado kala duwan.",
   "privacy_sla": "100% bilaashada kala duwan WebRTC & Web Audio kala duwan: samaysanaha qofaadaha kala duwan waxaa uu ugu qaado kala duwan, waxaa la'aan uu qaado ama uu qaado kala duwan.",
-  "ad_reserve": "Kurbaadaha Ilaalaha / AdSense (Kala duwan, Bixinta Kamera, 0 Shift Layout)"
+  "ad_reserve": "Kurbaadaha Ilaalaha / AdSense (Kala duwan, Bixinta Kamera, 0 Shift Layout)",
+  "h3_mic_wave": "Dalabka Microphone-ka Laga Ogaayo & Sida Uu Kala Duwanayo",
+  "h3_zoom_prep": "Dib u Guulaysiqa Kooxda & Isbeddeldada Framing",
+  "btn_zoom_call": "Isbeddeldada Call-ka (La Mirro)",
+  "p_zoom_prep": "Ka beddeli isbeddeldada aduunka qalka ka mid ah qaabka 16:9 rule-of-thirds, ka wardi la mid ah lighting-ka front-ka, iyo ka wardi camera-ka iyo microphone-ka ka hor imanaya Zoom, Google Meet, Microsoft Teams, ama Discord.",
+  "h3_res_matrix": "Matrix-ka Qaybta Sensor-ka Ka Mid Ah (480p ilaa 4K)"
 }

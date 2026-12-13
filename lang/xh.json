@@ -72,5 +72,10 @@
   "btn_speaker": "Test Speaker Chime",
   "privacy_gate_msg": "Kwaba okuqondile ukuqhuba i-Start Camera ukupreview lokuthengisa. I-vidio ne-audio asikwazi kuqhuba kwenzeke ukuze ukuphatha.",
   "privacy_sla": "I-WebRTC ne-Web Audio ku-browser 100% okuqondile: iqondiso iqhuba kwakusetyintile, asikwazi ukuthengisa ukuze ukuphatha.",
-  "ad_reserve": "I-slot i-AdSense i-ready (Beneath Camera Stage, Zero Layout Shift)"
+  "ad_reserve": "I-slot i-AdSense i-ready (Beneath Camera Stage, Zero Layout Shift)",
+  "h3_mic_wave": "Ukuphinda Umoya Womicrophone & Uvavanyo Lomphathi",
+  "h3_zoom_prep": "Ukuqwalasela Umbono Wengxoxo & Ukuqinisekisa Ukuphakathi",
+  "btn_zoom_call": "Ukuqwalasela Umbono Wengxoxo (Unganxibelelwa)",
+  "p_zoom_prep": "Qinisekisa ukupheleleka kwe-16:9 nge-grid yezinto ezintathu, qinisekisa ukukhanya olulungileyo olusempambeni, uqinisekise icamera ne-microphone yakho eyasebenza phambi kokuthi uqale i-Zoom, i-Google Meet, i-Microsoft Teams, okanye i-Discord.",
+  "h3_res_matrix": "Imatriki Yezakhono Ze-Sensor Eyasebenza (480p ukuya ku-4K)"
 }

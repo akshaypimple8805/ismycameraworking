@@ -72,5 +72,10 @@
   "btn_speaker": "Test Høyttalerklokke",
   "privacy_gate_msg": "Klikk Start Kamera for å vise forhåndsvisning lokalt. Ingen video eller lyd forlater enheten ditt.",
   "privacy_sla": "100% privat nettleser WebRTC & Web Audio forhåndsvisning: tillatelse utløses kun ved klikk, aldri registrert eller lastet opp.",
-  "ad_reserve": "Sponsor / AdSense klar plassering (Under kamera-scene, null layout-flyt)"
+  "ad_reserve": "Sponsor / AdSense klar plassering (Under kamera-scene, null layout-flyt)",
+  "h3_mic_wave": "Live mikrofonbølgeform og høyttalertest",
+  "h3_zoom_prep": "Møte forhåndsvisning og innramningskontroll",
+  "btn_zoom_call": "Forhåndsvis samtalevisning (uspeilet)",
+  "p_zoom_prep": "Kontroller øyennivåramming med 16:9 tredelingsrutenett, bekreft varm forbelysning, og bekreft aktivt kamera og mikrofon før du starter Zoom, Google Meet, Microsoft Teams eller Discord.",
+  "h3_res_matrix": "Aktiv sensorkapabilitetsmatrise (480p til 4K)"
 }

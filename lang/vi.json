@@ -72,5 +72,10 @@
   "btn_speaker": "Kiểm tra âm thanh loa",
   "privacy_gate_msg": "Nhấn Bắt đầu Camera để xem trước cục bộ. Không có video hay âm thanh rời khỏi thiết bị của bạn.",
   "privacy_sla": "Xem trước WebRTC & Web Audio riêng tư 100%: quyền truy cập chỉ kích hoạt khi click, không bao giờ ghi nhận hay tải lên.",
-  "ad_reserve": "Vị trí đăng ký Sponsor / AdSense (Dưới khu vực Camera, Không làm thay đổi bố cục)"
+  "ad_reserve": "Vị trí đăng ký Sponsor / AdSense (Dưới khu vực Camera, Không làm thay đổi bố cục)",
+  "h3_mic_wave": "Biểu đồ sóng micro trực tiếp & kiểm tra loa",
+  "h3_zoom_prep": "Giao diện trước cuộc họp & kiểm tra khung hình",
+  "btn_zoom_call": "Xem trước giao diện cuộc gọi (Không gương)",
+  "p_zoom_prep": "Kiểm tra khung hình mắt bằng lưới quy tắc ba phần 16:9, xác nhận ánh sáng trước ấm và xác nhận camera và micro đang hoạt động trước khi khởi chạy Zoom, Google Meet, Microsoft Teams hoặc Discord.",
+  "h3_res_matrix": "Ma trận khả năng cảm biến hoạt động (480p đến 4K)"
 }

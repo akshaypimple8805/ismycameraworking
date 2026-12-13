@@ -72,5 +72,10 @@
   "btn_speaker": "Kuluvchi chimesini tekshirish",
   "privacy_gate_msg": "Boshlangʻich kamera koʻrinishini ko‘rish uchun Boshlash tugmasini bosing. Videoni yoki audioni sizning qurilmingizdan hech qachon chiqarmaymiz.",
   "privacy_sla": "100% maxfuul browser WebRTC va Web Audio ko‘rinishi: ruxsat faqat boshlang‘ich bosilganda faollashtiriladi, yozuv yoki yuklanmaydi.",
-  "ad_reserve": "Reklama / AdSense Tayanchani (Kamera Tumanining Pastida, Yer O‘zgartirmasliklari Nolga teng)"
+  "ad_reserve": "Reklama / AdSense Tayanchani (Kamera Tumanining Pastida, Yer O‘zgartirmasliklari Nolga teng)",
+  "h3_mic_wave": "Faol mikrofon chizig'i va rivojlatuvchi sinovi",
+  "h3_zoom_prep": "Pishirish oldingi ko'rinish va kadrlash tekshiruvi",
+  "btn_zoom_call": "Ko'rinishni oldindan ko'rish (O'ynatilmagan)",
+  "p_zoom_prep": "Zoom, Google Meet, Microsoft Teams yoki Discordni ishga tushiridan oldin 16:9 uchta qismli qator bilan quvvatli kadrlashni tekshiring, issiq oldin yoritishni tasdiqlang va faol kamerangiz va mikrofoningizni tekshiring.",
+  "h3_res_matrix": "Faol sensor imkoniyatlar matritsi (480p dan 4K gacha)"
 }

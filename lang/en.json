@@ -72,5 +72,10 @@
   "btn_speaker": "Test Speaker Chime",
   "privacy_gate_msg": "Click Start Camera to preview locally. Zero video or audio leaves your device.",
   "privacy_sla": "100% private browser WebRTC & Web Audio preview: permission triggers only on click, never recorded or uploaded.",
-  "ad_reserve": "Sponsor / AdSense Ready Slot (Below Camera Stage, Zero Layout Shift)"
+  "ad_reserve": "Sponsor / AdSense Ready Slot (Below Camera Stage, Zero Layout Shift)",
+  "h3_mic_wave": "Live Microphone Waveform & Speaker Test",
+  "h3_zoom_prep": "Meeting Pre-Call View & Framing Check",
+  "btn_zoom_call": "Preview Call View (Unmirrored)",
+  "p_zoom_prep": "Check eye-level framing with the 16:9 rule-of-thirds grid, verify warm front lighting, and confirm your active camera and microphone before launching Zoom, Google Meet, Microsoft Teams, or Discord.",
+  "h3_res_matrix": "Active Sensor Capability Matrix (480p to 4K)"
 }

@@ -72,5 +72,10 @@
   "btn_speaker": "Preizkušaj glasovni signal",
   "privacy_gate_msg": "Kliknite Zaženi kamero za lokalno predproizvodnjo. Nič videa ali zvoka ni iz tvorečnega izposojanja.",
   "privacy_sla": "100% zasebna brskalniška WebRTC & Web Audio predproizvodnja: dovoljenja se aktivirajo le po kliku, nikoli ni zapisana ali poslana.",
-  "ad_reserve": "Sponzor / AdSense pripravljeno mesto (pod ravnino kamere, nič presmikanj layouta)"
+  "ad_reserve": "Sponzor / AdSense pripravljeno mesto (pod ravnino kamere, nič presmikanj layouta)",
+  "h3_mic_wave": "Živo valovito oblike mikrofonov in preverjanje zvočnika",
+  "h3_zoom_prep": "Predsestanek pogleda in preverjanje okvirja",
+  "btn_zoom_call": "Predogled pogleda klica (nerazvedrano)",
+  "p_zoom_prep": "Preverite ravnanje na ravni oči z mrežo 16:9 tretjine, preverite toplo predno osvetlitev in potrdite aktivno kamero in mikrofon pred zagonom Zoom, Google Meet, Microsoft Teams ali Discord.",
+  "h3_res_matrix": "Matrika aktivne zmogljivosti senzorja (480p do 4K)"
 }

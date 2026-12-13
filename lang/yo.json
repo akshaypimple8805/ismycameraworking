@@ -72,5 +72,10 @@
   "btn_speaker": "Test Speaker Chime",
   "privacy_gate_msg": "Kọ́ra Camera ti o n ṣeṣin lọ́gbọ́run. Aṣaṣe video ati aṣaṣe auralẹ̀ ti o ṣọ́ra lọ́pọ̀rọ̀ ti o ti ṣe. Lè ṣeṣin lọ́gbọ́run, aṣaṣe video ati aṣaṣe auralẹ̀ ti o ṣọ́ra lọ́pọ̀rọ̀ ti o ti ṣe lè fi ṣọ́ra lọ́pọ̀rọ̀.",
   "privacy_sla": "Ibẹ̀-ẹ̀dá 100% aṣa-awọn àpẹẹrẹ weba iṣẹ́-ọ̀rọ̀: ṣeṣẹ́ ròòjọ́ ní ọ̀pọ̀, kó le fi ṣọ́ra kọ́pa kọ́pa kọ́pa.",
-  "ad_reserve": "Àtọ́-ìbílẹ̀ / AdSense Ready Slot (Ní àpẹẹrẹ Ìbílẹ̀ Camera, Ṣeṣẹ́ ròòjọ́ àtọ́-ìbílẹ̀)"
+  "ad_reserve": "Àtọ́-ìbílẹ̀ / AdSense Ready Slot (Ní àpẹẹrẹ Ìbílẹ̀ Camera, Ṣeṣẹ́ ròòjọ́ àtọ́-ìbílẹ̀)",
+  "h3_mic_wave": "Afin Aṣẹ̀rẹ̀ Míkírọ́fọ̀n Láìwá & Ìmọ̀ranra Ọ̀rọ̀",
+  "h3_zoom_prep": "Ìtànṣe Ìbáṣepọ̀ Ìjọba & Ìwádìí Fọ́kùsì",
+  "btn_zoom_call": "Ìtẹ́lẹ̀wọ́ Ìbáṣepọ̀ (Tí a kò ṣe Mírọ́)",
+  "p_zoom_prep": "Ṣàyéwò ìfọ́kùsì ní àpẹrẹ 16:9 tó wà ní ọ́run, ṣàlàyé ìmọ̀lára tó dára ní àgbègbè, àti ṣàfikún ẹ̀rọ̀ àwọn àkọ́lé àti míkírọ́fọ̀n tí ó ṣíṣẹ́ nípa síi Zoom, Google Meet, Microsoft Teams, tabi Discord.",
+  "h3_res_matrix": "Mátíríks Ìtọ́kasí Ìlérí Sẹ́nsọ̀ (480p síi 4K)"
 }

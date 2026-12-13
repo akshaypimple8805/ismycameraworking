@@ -72,5 +72,10 @@
   "btn_speaker": "Test Højttalerklokke",
   "privacy_gate_msg": "Klik Start Kamera for at forhåndsvis lokalt. Der forlader ingen video eller lyd din enhed.",
   "privacy_sla": "100% privat browser WebRTC & Web Audio preview: tilladelse aktiveres kun ved klik, aldrig optaget eller uploadet.",
-  "ad_reserve": "Sponsor / AdSense klar plads (Under kamera-scenen, nul layout-skift)."
+  "ad_reserve": "Sponsor / AdSense klar plads (Under kamera-scenen, nul layout-skift).",
+  "h3_mic_wave": "Live mikrofonbølgeform og højttalertest",
+  "h3_zoom_prep": "Møde forhåndsvisning og indramningstjek",
+  "btn_zoom_call": "Forhåndsvis opkaldsvisning (uspejlet)",
+  "p_zoom_prep": "Tjek øjenhøjdeindramning med 16:9 tredjedelsregel-gitteret, bekræft varm forbelysning, og bekræft dit aktive kamera og mikrofon før du starter Zoom, Google Meet, Microsoft Teams eller Discord.",
+  "h3_res_matrix": "Aktiv sensor kapacitetsmatrix (480p til 4K)"
 }

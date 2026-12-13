@@ -72,5 +72,10 @@
   "btn_speaker": "Test Speaker Chime",
   "privacy_gate_msg": "Kwenza Isikhalo SikaKamera ukuqhubeka kwakho. I-ivideo noma i-audio abanzi ukuqhubeka kwakho ukuqhubeka kwemakhompyu.",
   "privacy_sla": "I-SLA 100% isibhizinisi esifanele ukuqhubeka kwe-WebRTC noma i-Web Audio ukuqhubeka kwakho: ukuqhubeka kwakho ukuqhubeka kwenziwayo ukuqhubeka kwenziwa ukuqhubeka kwenziwa.",
-  "ad_reserve": "Isikweletu Sabhizinisi / AdSense (Kubhizinisi, Ukusekelwa Kwe-Layout Kwe-0)"
+  "ad_reserve": "Isikweletu Sabhizinisi / AdSense (Kubhizinisi, Ukusekelwa Kwe-Layout Kwe-0)",
+  "h3_mic_wave": "Ukwazi i-Waveform ye-Microphone eNqaba & Ukuqinisekisa i-Speaker",
+  "h3_zoom_prep": "Ukuqala i-Meeting & Ukwazi i-Framing",
+  "btn_zoom_call": "Bona i-View ye-Call (Ayikhi-Mirror)",
+  "p_zoom_prep": "Gcina ukuhlangabezana kwezame ngokwesikhashana ngesikhundla se-16:9 rule-of-thirds, uqinisekise ukuthi umkhovuso omusha uvelaphi emuva, futhi uqinisekise i-camera yakho eyakhiweyo noma i-microphone kuya kuqala i-Zoom, i-Google Meet, i-Microsoft Teams, noma i-Discord.",
+  "h3_res_matrix": "I-Matrix ye-Amakhiqizo okuSebenzayo (480p kuya ku-4K)"
 }
