@@ -60,20 +60,22 @@
     </div>
   </header>
   <main class="container main-content">
-    <section class="page-card">
-      <h1>Disclaimer</h1>
-      <p><em>Effective Date: December 9, 2026 &bull; Last updated: December 9, 2026</em></p>
-      <p><strong>IsMyCameraWorking</strong> (<code>https://ismycameraworking.maharashtraboardsolutions.net/</code>) is provided free as an informational browser diagnostic utility for checking webcams, microphones, resolutions, and common operating system permission issues.</p>
-
-      <h2>1. Non-Certified Diagnostic Notice &amp; Driver Variance</h2>
-      <p>Browser WebRTC capabilities depend on your operating system, USB port speed, camera firmware, and browser sandbox permissions. Measured resolution, FPS, and brightness values are live client-side readings and do not constitute certified laboratory hardware calibration or official manufacturer repair diagnostics.</p>
-
-      <h2>2. Non-Affiliation Statement</h2>
-      <p>IsMyCameraWorking is an independent tool developed by Akshay Pimple and is <strong>not affiliated with, endorsed by, or sponsored by</strong> Zoom Video Communications, Google (Google Meet / Chrome / ChromeOS / Android), Microsoft (Windows / Teams), Discord, Apple (macOS / Safari / iOS), OBS Project, Logitech, Razer, or any third-party hardware or video conferencing company.</p>
-
-      <h2>3. Limitation of Liability</h2>
-      <p>You use these browser utilities and troubleshooting guides at your own discretion without warranties of uninterrupted availability, fitness for specialized medical/industrial inspection, or guaranteed compatibility with every legacy webcam driver.</p>
-    </section>
+<style>
+.cam-leg{padding-block:8px 18px}
+.cam-tag{display:inline-block;padding:3px 10px;border-radius:6px;background:var(--bg-soft,#ecfdf5);color:var(--accent,#047857);border:1px solid var(--border,#cbd5e1);font-size:.73rem;font-weight:800;text-transform:uppercase;margin-bottom:8px}
+.cam-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:15px;margin:15px 0}
+.cam-card{min-width:0;padding:16px;border-radius:12px;border:1px solid var(--border,#cbd5e1);background:var(--bg-elevated,var(--bg,#fff))}
+.cam-field{display:flex;flex-direction:column;gap:5px;margin-bottom:10px;min-width:0}
+.cam-field label{font-size:.82rem;font-weight:700;color:var(--text-muted,#475569)}
+.cam-field input,.cam-field select,.cam-field textarea{width:100%;min-width:0;padding:9px 11px;border-radius:8px;border:1px solid var(--border,#cbd5e1);background:var(--bg-input,var(--bg,#fff));font:inherit}
+@media(max-width:760px){.cam-grid{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="page-card cam-leg">
+  <span class="cam-tag">Hardware Compatibility Notice</span>
+  <h1>Disclaimer</h1>
+  <p><em>Effective Date: December 13, 2026 &bull; Last updated: December 13, 2026</em></p>
+  <p>A working browser loopback test confirms local webcam/mic availability in your current browser tab; individual conferencing apps (Zoom, Teams, Google Meet) apply separate bitrate, firewall, and driver pipelines. Independently maintained by Akshay Pimple; <strong>not affiliated with Logitech, Apple, Microsoft, Google Meet, Zoom, or OBS</strong>.</p>
+</section>
   </main>
   <footer class="site-footer">
     <div class="container footer-grid">

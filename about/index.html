@@ -60,23 +60,26 @@
     </div>
   </header>
   <main class="container main-content">
-    <section class="page-card">
-      <h1>About Us | IsMyCameraWorking</h1>
-      <p><em>Last updated: December 9, 2026</em></p>
-      <p><strong>IsMyCameraWorking</strong> (<code>https://ismycameraworking.maharashtraboardsolutions.net/</code>) is built and maintained by <strong>Akshay Pimple</strong>, an independent web developer and utility tool maker. I created IsMyCameraWorking after auditing legacy webcam testers that buried the start button beneath oversized ad iframes, crashed with JavaScript console errors, separated microphone checks onto buggy subpages, or forced SaaS account signups just to preview your own lens.</p>
-
-      <h2>1. Browser Diagnostics &amp; Engineering Methodology</h2>
-      <p>Every video preview, microphone waveform, and resolution probe executes strictly inside your browser using native W3C standards: <code>navigator.mediaDevices.getUserMedia()</code>, <code>MediaStreamTrack.getSettings()</code>, <code>Web Audio API AnalyserNode</code>, and offscreen 2D canvas luminance sampling. Frame rates are measured directly from rendered frames rather than guessed from driver labels, and our 480p-to-4K capability prober validates real negotiated stream dimensions step by step.</p>
-
-      <h2>2. Diagnostic Limits &amp; Hardware Accuracy</h2>
-      <p>Browser privacy sandboxes intentionally conceal device labels until permission is granted, and virtual camera drivers (such as OBS Virtual Camera) report software-scaled resolutions rather than physical sensor pixels. Our troubleshooter surfaces those distinctions clearly alongside actionable Windows 11, macOS, Chromebook, iOS, and Android checklists.</p>
-
-      <h2>3. Zero-Upload Privacy &amp; Transparent Advertising</h2>
-      <p>We never stream, capture, record, or transmit webcam frames, microphone audio, PNG snapshots, or WebM clips to any backend server. Permission prompts trigger solely when you click Start Camera. To keep all diagnostic tools free globally, the site supports standard display advertising (Google AdSense) placed cleanly inside fixed-height reserves below the interactive cockpit so layouts never shift mid-test.</p>
-
-      <h2>4. Editorial Standards, Corrections &amp; Developer Contact</h2>
-      <p>Every troubleshooting step and resolution table is verified against live desktop and mobile browser APIs and reviewed regularly as OS privacy menus evolve. Found a browser edge case, driver quirk, or translation correction? Reach me directly at <a href="mailto:marathijosh143@gmail.com">marathijosh143@gmail.com</a> (or via our <a href="/contact/">Contact Page</a>) with a 24-48 hour response target. Connect via <a href="https://akshaypimple8805.github.io/" target="_blank" rel="noopener">Portfolio</a> &bull; <a href="https://github.com/akshaypimple8805" target="_blank" rel="noopener">GitHub</a> &bull; <a href="https://www.instagram.com/_akshay_pimpale/?hl=en" target="_blank" rel="noopener">Instagram</a> &bull; <a href="https://mr.quora.com/profile/Akshay-Pimpale-14" target="_blank" rel="noopener">Quora</a>.</p>
-    </section>
+<style>
+.cam-leg{padding-block:8px 18px}
+.cam-tag{display:inline-block;padding:3px 10px;border-radius:6px;background:var(--bg-soft,#ecfdf5);color:var(--accent,#047857);border:1px solid var(--border,#cbd5e1);font-size:.73rem;font-weight:800;text-transform:uppercase;margin-bottom:8px}
+.cam-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:15px;margin:15px 0}
+.cam-card{min-width:0;padding:16px;border-radius:12px;border:1px solid var(--border,#cbd5e1);background:var(--bg-elevated,var(--bg,#fff))}
+.cam-field{display:flex;flex-direction:column;gap:5px;margin-bottom:10px;min-width:0}
+.cam-field label{font-size:.82rem;font-weight:700;color:var(--text-muted,#475569)}
+.cam-field input,.cam-field select,.cam-field textarea{width:100%;min-width:0;padding:9px 11px;border-radius:8px;border:1px solid var(--border,#cbd5e1);background:var(--bg-input,var(--bg,#fff));font:inherit}
+@media(max-width:760px){.cam-grid{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="page-card cam-leg">
+  <span class="cam-tag">WebRTC Hardware Diagnostic</span>
+  <h1>How IsMyCameraWorking Tests Lenses &amp; Microphones Without Cloud Video</h1>
+  <p><em>Last updated: December 13, 2026</em></p>
+  <p>Nobody wants to join a live client interview or doctor visit only to discover muted audio or black webcam video. Created by <strong>Akshay Pimple</strong>, <strong>IsMyCameraWorking</strong> (<code>https://ismycameraworking.maharashtraboardsolutions.net/</code>) accesses <code>navigator.mediaDevices.getUserMedia()</code> purely locally inside your browser tab on click, never firing background permissions on load and never streaming video packets anywhere.</p>
+  <div class="cam-grid">
+    <div class="cam-card"><h3>Live Resolution &amp; FPS Readout</h3><p>Inspects actual sensor pixel tracks, mirror toggles, and still snapshots offline before your Zoom, Teams, or Meet call.</p></div>
+    <div class="cam-card"><h3>Zero-Cloud AdSense Model</h3><p>Free globally via Google AdSense ads. Support via <a href="/contact/">Contact Us</a>, <a href="mailto:marathijosh143@gmail.com">marathijosh143@gmail.com</a> (24 to 48h SLA): <a href="https://akshaypimple8805.github.io/" target="_blank" rel="noopener">Portfolio</a> &bull; <a href="https://github.com/akshaypimple8805" target="_blank" rel="noopener">GitHub</a> &bull; <a href="https://www.instagram.com/_akshay_pimpale/?hl=en" target="_blank" rel="noopener">Instagram</a> &bull; <a href="https://mr.quora.com/profile/Akshay-Pimpale-14" target="_blank" rel="noopener">Quora</a>.</p></div>
+  </div>
+</section>
   </main>
   <footer class="site-footer">
     <div class="container footer-grid">

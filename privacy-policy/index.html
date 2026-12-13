@@ -60,27 +60,23 @@
     </div>
   </header>
   <main class="container main-content">
-    <section class="page-card">
-      <h1>Privacy Policy</h1>
-      <p><em>Effective Date: December 9, 2026 &bull; Last updated: December 9, 2026</em></p>
-      <p>Your visual and audio privacy comes first on <strong>IsMyCameraWorking</strong> (<code>https://ismycameraworking.maharashtraboardsolutions.net/</code>). This policy explains what remains strictly inside your browser and how Google advertising and standard web logs operate.</p>
-
-      <h2>1. 100% Client-Side Camera, Microphone &amp; Recordings</h2>
-      <p>All webcam video previews, resolution probes, microphone dB waveforms, 5-second voice playback buffers, PNG snapshots, and WebM clip recordings remain strictly inside your browser's local memory. We never access your camera or microphone automatically on page load, and we never transmit, record, or store video frames or audio streams on any external server. Display theme preference (<code>camera_theme_v1</code>) is saved locally inside <code>localStorage</code> solely on your device.</p>
-
-      <h2>2. Google AdSense &amp; Third-Party Cookies</h2>
-      <ul>
-        <li>Third-party vendors, including Google, use cookies (including the DoubleClick DART cookie) to serve ads based on a visitor's prior visits to this website or other websites.</li>
-        <li>Learn how Google uses information from sites or apps that use our services here: <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener">https://policies.google.com/technologies/partner-sites</a>.</li>
-        <li>You may opt out of personalized advertising anytime via <a href="https://www.google.com/settings/ads" target="_blank" rel="noopener">Google Ads Settings</a>.</li>
-      </ul>
-
-      <h2>3. GDPR / EEA / UK &amp; CCPA / CPRA Rights</h2>
-      <p>Visitors in the European Economic Area, United Kingdom, or California may request access, correction, or deletion of any direct email communication sent to us, and may opt out of personalized advertising cookies through browser privacy settings or Google Ads Settings. We do not sell personal information.</p>
-
-      <h2>4. Children's Privacy (COPPA)</h2>
-      <p>IsMyCameraWorking collects no user accounts, login profiles, or personal data from children under 13. For any privacy inquiry, email <a href="mailto:marathijosh143@gmail.com">marathijosh143@gmail.com</a>.</p>
-    </section>
+<style>
+.cam-leg{padding-block:8px 18px}
+.cam-tag{display:inline-block;padding:3px 10px;border-radius:6px;background:var(--bg-soft,#ecfdf5);color:var(--accent,#047857);border:1px solid var(--border,#cbd5e1);font-size:.73rem;font-weight:800;text-transform:uppercase;margin-bottom:8px}
+.cam-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:15px;margin:15px 0}
+.cam-card{min-width:0;padding:16px;border-radius:12px;border:1px solid var(--border,#cbd5e1);background:var(--bg-elevated,var(--bg,#fff))}
+.cam-field{display:flex;flex-direction:column;gap:5px;margin-bottom:10px;min-width:0}
+.cam-field label{font-size:.82rem;font-weight:700;color:var(--text-muted,#475569)}
+.cam-field input,.cam-field select,.cam-field textarea{width:100%;min-width:0;padding:9px 11px;border-radius:8px;border:1px solid var(--border,#cbd5e1);background:var(--bg-input,var(--bg,#fff));font:inherit}
+@media(max-width:760px){.cam-grid{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="page-card cam-leg">
+  <span class="cam-tag">Zero Video Server Upload</span>
+  <h1>Privacy Policy for Webcam &amp; Microphone Testing</h1>
+  <p><em>Effective Date: December 13, 2026 &bull; Last updated: December 13, 2026</em></p>
+  <p><strong>Camera and Microphone Hardware Feeds Stay 100% On Device:</strong> Live preview frames and mic decibel bars loop strictly inside local HTML5 <code>&lt;video&gt;</code> and Web Audio nodes inside your own browser RAM. Stopping the test or closing the tab immediately cuts hardware access; zero video, snapshots, or voice recordings are ever uploaded or stored.</p>
+  <p><strong>Google AdSense, GDPR, CCPA &amp; COPPA:</strong> Third-party ad partners including Google use cookies (<a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener">Google Partner Sites</a>; opt out in <a href="https://www.google.com/settings/ads" target="_blank" rel="noopener">Google Ads Settings</a>). We sell zero personal info (CCPA), do not knowingly target under-13 children (COPPA), and delete support emails sent to <a href="mailto:marathijosh143@gmail.com">marathijosh143@gmail.com</a> upon GDPR request.</p>
+</section>
   </main>
   <footer class="site-footer">
     <div class="container footer-grid">
