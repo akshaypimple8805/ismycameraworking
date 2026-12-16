@@ -13,5 +13,5 @@
 ## Architecture & Policies
 - 100% client-side execution via HTML5, CSS3, Vanilla JavaScript, MediaDevices API, and Web Audio API.
 - Zero video or audio leaves the user's browser. Permission prompts trigger strictly on user click.
-- Contact & feedback: marathijosh143@gmail.com
+- Contact & feedback: kpimple234+cam@gmail.com
 - Legal pages: /about/, /contact/, /privacy-policy/, /disclaimer/, /terms/
